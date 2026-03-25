@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgGradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#1D3557" />
+            <stop offset="100%" stop-color="#0a192f" />
+        </linearGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#bgGradient2)" />
+    <!-- Stripes -->
+    <rect x="0" y="360" width="800" height="10" fill="#E63946" />
+    <rect x="0" y="380" width="800" height="20" fill="#FFFFFF" />
+    <text x="400" y="180" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="52" font-weight="900" letter-spacing="2">STANDING TOGETHER</text>
+    <text x="400" y="250" dominant-baseline="middle" text-anchor="middle" fill="#E63946" font-family="'Inter', sans-serif" font-size="64" font-weight="900" letter-spacing="4">FOR CHANGE</text>
+</svg>

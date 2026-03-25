@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgGradient3" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#457b9d" />
+            <stop offset="50%" stop-color="#1D3557" />
+            <stop offset="100%" stop-color="#E63946" />
+        </linearGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#bgGradient3)" />
+    <!-- Badge circle -->
+    <circle cx="400" cy="200" r="160" fill="rgba(255,255,255,0.1)" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="10 10"/>
+    <text x="400" y="180" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="46" font-weight="900" letter-spacing="3">JOIN THE CAMPAIGN</text>
+    <text x="400" y="240" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="60" font-weight="900" letter-spacing="4">TODAY!</text>
+</svg>

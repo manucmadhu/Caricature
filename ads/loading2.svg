@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+    <rect width="100%" height="100%" fill="#E63946" />
+    <path d="M0,800 L800,0 L800,800 Z" fill="#800000" />
+    <text x="400" y="380" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', sans-serif" font-size="68" font-weight="900" letter-spacing="2">YOUR SUPPORT</text>
+    <text x="400" y="460" dominant-baseline="middle" text-anchor="middle" fill="#FFD700" font-family="'Inter', sans-serif" font-size="76" font-weight="900" letter-spacing="4">MATTERS</text>
+</svg>
